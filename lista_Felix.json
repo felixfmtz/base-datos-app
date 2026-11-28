@@ -100,6 +100,10 @@
         "obra ": {
             "valor": 6100000,
             "accion": "sumar"
+        },
+        "ob": {
+            "valor": 495000,
+            "accion": "sumar"
         }
     }
 }
