@@ -91,6 +91,10 @@
         "comutilve": {
             "valor": 280000,
             "accion": "sumar"
+        },
+        "saul ": {
+            "valor": 60000,
+            "accion": "sumar"
         }
     }
 }
