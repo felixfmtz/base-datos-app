@@ -35,6 +35,14 @@
                     "NCuotas": "6",
                     "Frecuencia": "Sábado",
                     "Transferencia": "Si"
+                },
+                {
+                    "nombreOriginal": "Maria Maricel Sanabria",
+                    "Deuda": "1.500.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "10",
+                    "Frecuencia": "Sábado",
+                    "Transferencia": "No"
                 }
             ]
         }
@@ -198,6 +206,12 @@
             "NoTCuota": 0,
             "NoTInteres": 0,
             "TCuota": 715000,
+            "TInteres": 0
+        },
+        "Maria Maricel Sanabria. 200.000*7. Sa": {
+            "NoTCuota": 800000,
+            "NoTInteres": 0,
+            "TCuota": 0,
             "TInteres": 0
         }
     },
