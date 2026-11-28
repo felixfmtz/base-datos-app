@@ -94,6 +94,12 @@
         },
         "Fermin Lopez. 220.000*6. Sa": {
             "sigpago": "01\/12\/2026"
+        },
+        "Rosalba Gonzalez Duarte. 30.000*24": {
+            "NoTCuota": 30000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
