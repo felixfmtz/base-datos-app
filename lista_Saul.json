@@ -87,5 +87,10 @@
             "sigpago": "02\/12\/2026"
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "comutilve": {
+            "valor": 280000,
+            "accion": "sumar"
+        }
+    }
 }
