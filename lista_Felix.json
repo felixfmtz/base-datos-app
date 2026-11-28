@@ -96,6 +96,10 @@
         "far": {
             "valor": 120000,
             "accion": "sumar"
+        },
+        "obra ": {
+            "valor": 6100000,
+            "accion": "sumar"
         }
     }
 }
