@@ -258,6 +258,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "numero"
+        },
+        "Nuvia Colman. 440.000*3": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 294000,
+            "TInteres": 0
         }
     },
     "Gastos": {
