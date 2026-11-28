@@ -258,6 +258,10 @@
         "sueldo": {
             "valor": 300000,
             "accion": "sumar"
+        },
+        "comi": {
+            "valor": 200000,
+            "accion": "sumar"
         }
     }
 }
