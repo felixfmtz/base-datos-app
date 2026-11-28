@@ -292,6 +292,10 @@
         "radio": {
             "valor": 1310000,
             "accion": "sumar"
+        },
+        "sueldo saul": {
+            "valor": 340000,
+            "accion": "sumar"
         }
     }
 }
