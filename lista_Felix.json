@@ -92,6 +92,10 @@
         "bruno": {
             "valor": 1400000,
             "accion": "sumar"
+        },
+        "far": {
+            "valor": 120000,
+            "accion": "sumar"
         }
     }
 }
