@@ -199,6 +199,12 @@
             "NoTInteres": 0,
             "TCuota": 140000,
             "TInteres": 0
+        },
+        "Mario Medina. 1.400.000*5": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1550000,
+            "TInteres": 0
         }
     },
     "Gastos": {
