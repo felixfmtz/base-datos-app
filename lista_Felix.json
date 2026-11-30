@@ -240,6 +240,10 @@
         "comida": {
             "valor": 200000,
             "accion": "sumar"
+        },
+        "jesica": {
+            "valor": 1800000,
+            "accion": "sumar"
         }
     }
 }
