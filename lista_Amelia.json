@@ -3,7 +3,16 @@
     "cuentas": [
         {
             "seccion": "Crear cuenta",
-            "items": []
+            "items": [
+                {
+                    "nombreOriginal": "Ignacio Fleitas",
+                    "Deuda": "500.000",
+                    "Garante": "Raquel ",
+                    "NCuotas": "6",
+                    "Frecuencia": "Lunes",
+                    "Transferencia": "Si"
+                }
+            ]
         }
     ],
     "Pagos": {
