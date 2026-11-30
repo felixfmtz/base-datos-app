@@ -439,6 +439,10 @@
         "tomate ": {
             "valor": 25000,
             "accion": "sumar"
+        },
+        "obra ": {
+            "valor": 70000,
+            "accion": "sumar"
         }
     }
 }
