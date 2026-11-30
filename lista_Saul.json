@@ -324,6 +324,10 @@
         "alan": {
             "valor": 50000,
             "accion": "sumar"
+        },
+        "Inter ": {
+            "valor": 130000,
+            "accion": "sumar"
         }
     }
 }
