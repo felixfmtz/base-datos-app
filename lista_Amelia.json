@@ -57,5 +57,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "tomate ": {
+            "valor": 25000,
+            "accion": "sumar"
+        }
+    }
 }
