@@ -371,6 +371,12 @@
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 600000
+        },
+        "Marcial Alfonzo Riquelme. Arcelia. 3.000.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 500000
         }
     },
     "Gastos": {
