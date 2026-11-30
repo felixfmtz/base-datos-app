@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "30\/11\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Denis Francisco Colman",
+                    "Deuda": "1.000.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "1",
+                    "Frecuencia": "Mensual",
+                    "Transferencia": "No"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Ana Rosio Villasboa. 220.000*6. Li": {
             "NoTCuota": 0,
