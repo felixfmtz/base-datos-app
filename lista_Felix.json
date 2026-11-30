@@ -11,6 +11,12 @@
         },
         "Anastacio Baez. 140.000*10. Sa. C1": {
             "sigpago": "05\/12\/2026"
+        },
+        "Maria Romina Sosa. 280.000*10. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 360000
         }
     },
     "Gastos": {}
