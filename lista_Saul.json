@@ -308,6 +308,10 @@
         "entregado ": {
             "valor": 6265000,
             "accion": "sumar"
+        },
+        "bruno": {
+            "valor": 40000,
+            "accion": "sumar"
         }
     }
 }
