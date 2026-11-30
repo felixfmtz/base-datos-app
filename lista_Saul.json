@@ -274,6 +274,12 @@
         },
         "Liliana Olmedo. 70.000*10. Mi": {
             "sigpago": "04\/12\/2026"
+        },
+        "Yenny Fabiola Segovia. 210.000*10. Lu": {
+            "NoTCuota": 210000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
