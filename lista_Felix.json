@@ -92,6 +92,10 @@
         "pan": {
             "valor": 36000,
             "accion": "sumar"
+        },
+        "far": {
+            "valor": 447000,
+            "accion": "sumar"
         }
     }
 }
