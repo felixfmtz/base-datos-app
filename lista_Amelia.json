@@ -301,6 +301,10 @@
         "combustible ": {
             "valor": 300000,
             "accion": "sumar"
+        },
+        "mama": {
+            "valor": 100000,
+            "accion": "sumar"
         }
     }
 }
