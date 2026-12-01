@@ -349,6 +349,12 @@
             "NoTInteres": 0,
             "TCuota": 40000,
             "TInteres": 0
+        },
+        "Jose Ovidio Cardozo. 20.000*33": {
+            "NoTCuota": 10000,
+            "NoTInteres": 0,
+            "TCuota": 10000,
+            "TInteres": 0
         }
     },
     "Gastos": {
