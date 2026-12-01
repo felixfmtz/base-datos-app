@@ -88,6 +88,10 @@
         "contador": {
             "valor": 500000,
             "accion": "sumar"
+        },
+        "pan": {
+            "valor": 36000,
+            "accion": "sumar"
         }
     }
 }
