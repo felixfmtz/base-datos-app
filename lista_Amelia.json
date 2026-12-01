@@ -133,6 +133,10 @@
         "leon": {
             "valor": 12000,
             "accion": "sumar"
+        },
+        "fruta ": {
+            "valor": 62000,
+            "accion": "sumar"
         }
     }
 }
