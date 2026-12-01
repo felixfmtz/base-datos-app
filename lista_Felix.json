@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "01\/12\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Jesica Figueredo",
+                    "Deuda": "500.000",
+                    "Garante": "marido",
+                    "NCuotas": "6",
+                    "Frecuencia": "",
+                    "Transferencia": "Si"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Bruno Martinez. 10.750.000": {
             "NoTCuota": 1000000,
