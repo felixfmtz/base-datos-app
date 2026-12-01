@@ -33,6 +33,12 @@
         },
         "Norma Beatriz Blanco. 98.000*10. Sa": {
             "sigpago": "04\/12\/2026"
+        },
+        "Maria Rolon. 840.000*5": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 840000,
+            "TInteres": 0
         }
     },
     "Gastos": {
