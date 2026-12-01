@@ -129,5 +129,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "leon": {
+            "valor": 12000,
+            "accion": "sumar"
+        }
+    }
 }
