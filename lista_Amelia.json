@@ -229,6 +229,10 @@
         "fruta ": {
             "valor": 62000,
             "accion": "sumar"
+        },
+        "combustible ": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
