@@ -84,6 +84,10 @@
         "bruno": {
             "valor": 1000000,
             "accion": "sumar"
+        },
+        "contador": {
+            "valor": 500000,
+            "accion": "sumar"
         }
     }
 }
