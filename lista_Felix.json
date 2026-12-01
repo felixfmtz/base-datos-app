@@ -10,6 +10,12 @@
         },
         "Victor Gimenez. 100.000*30. Sa": {
             "sigpago": "05\/12\/2026"
+        },
+        "Fermin Lopez. 220.000*6. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {
