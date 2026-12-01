@@ -213,6 +213,12 @@
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 0
+        },
+        "Cristina Cabral. 770.000. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 770000,
+            "TInteres": 0
         }
     },
     "Gastos": {
