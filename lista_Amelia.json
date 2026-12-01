@@ -31,6 +31,12 @@
         },
         "Weneslaa Gimenez. 1.300.000": {
             "sigpago": "14\/12\/2026"
+        },
+        "Hector Recalde. Cel Xiomi 15C. 100.000*18. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 80000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
