@@ -144,6 +144,10 @@
         "far": {
             "valor": 447000,
             "accion": "sumar"
+        },
+        "clinica": {
+            "valor": 500000,
+            "accion": "sumar"
         }
     }
 }
