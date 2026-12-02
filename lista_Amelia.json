@@ -135,6 +135,12 @@
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 0
+        },
+        "Griselda Pereira. Rolando. 770.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 70000,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
