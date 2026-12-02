@@ -187,6 +187,10 @@
         "gast": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "reak": {
+            "valor": 105000,
+            "accion": "sumar"
         }
     }
 }
