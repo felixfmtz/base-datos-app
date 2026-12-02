@@ -53,6 +53,13 @@
         },
         "Luis Garcia. 560.000*5": {
             "sigpago": "05\/12\/2026"
+        },
+        "Bruno Martinez. 10.750.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "pag"
         }
     },
     "Gastos": {}
