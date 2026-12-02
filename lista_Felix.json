@@ -42,6 +42,13 @@
             "TInteres": 0
         },
         "Victor Gimenez. 100.000*30. Sa": {
+            "sigpago": "05\/12\/2026",
+            "NoTCuota": 100000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
+        },
+        "Elvio Fariña. 210.000*10. Sa": {
             "sigpago": "05\/12\/2026"
         }
     },
