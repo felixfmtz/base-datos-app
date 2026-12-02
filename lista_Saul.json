@@ -21,5 +21,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "mama": {
+            "valor": 5000,
+            "accion": "sumar"
+        }
+    }
 }
