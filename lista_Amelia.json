@@ -177,5 +177,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "gast": {
+            "valor": 20000,
+            "accion": "sumar"
+        }
+    }
 }
