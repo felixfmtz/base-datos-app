@@ -72,6 +72,12 @@
             "NoTInteres": 0,
             "TCuota": 20000,
             "TInteres": 180000
+        },
+        "Antonia Miguela Rojas. 210.000*10. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 175000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
