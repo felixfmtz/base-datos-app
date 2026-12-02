@@ -92,5 +92,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "real": {
+            "valor": 1100000,
+            "accion": "sumar"
+        }
+    }
 }
