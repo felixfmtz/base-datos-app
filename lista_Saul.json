@@ -13,6 +13,12 @@
             "NoTInteres": 0,
             "TCuota": 180000,
             "TInteres": 0
+        },
+        "Ignacio Melgarejo. 20.000*33": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 40000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
