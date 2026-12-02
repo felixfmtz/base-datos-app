@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "02\/12\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Sonia Larrea",
+                    "Deuda": "1.000.000",
+                    "Garante": "teresita",
+                    "NCuotas": "10",
+                    "Frecuencia": "Sábado",
+                    "Transferencia": "No"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Oscar Franco. 140.000*10. Vi": {
             "NoTCuota": 0,
