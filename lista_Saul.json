@@ -1,6 +1,16 @@
 {
     "fecha_ultimo_guardado": "02\/12\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Pedido",
+            "items": [
+                {
+                    "nombreOriginal": "Ignacio Melgarejo",
+                    "dia": "Ju"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Epifania Ortiz. 60.000*44. C1": {
             "NoTCuota": 0,
