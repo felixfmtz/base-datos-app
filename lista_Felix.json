@@ -59,6 +59,14 @@
                     "NCuotas": "6",
                     "Frecuencia": "Miércoles",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Maria Tomasa Ruiz",
+                    "Deuda": "1.725.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "25",
+                    "Frecuencia": "Lunes",
+                    "Transferencia": "Si"
                 }
             ]
         }
