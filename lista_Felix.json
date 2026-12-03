@@ -72,6 +72,12 @@
         },
         "Marian Cristina Duarte. 280.000*5": {
             "sigpago": "05\/12\/2026"
+        },
+        "Digna Lopez. 245.000*4": {
+            "NoTCuota": 490000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
