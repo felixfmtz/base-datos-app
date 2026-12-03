@@ -226,6 +226,10 @@
         "remefio": {
             "valor": 427000,
             "accion": "sumar"
+        },
+        "combustible ": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
