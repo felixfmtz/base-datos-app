@@ -130,6 +130,10 @@
         "julio": {
             "valor": 300000,
             "accion": "sumar"
+        },
+        "auto": {
+            "valor": 450000,
+            "accion": "sumar"
         }
     }
 }
