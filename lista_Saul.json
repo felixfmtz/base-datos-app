@@ -24,5 +24,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "comutilve ": {
+            "valor": 280000,
+            "accion": "sumar"
+        }
+    }
 }
