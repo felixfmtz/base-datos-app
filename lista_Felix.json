@@ -122,6 +122,10 @@
         "asado": {
             "valor": 78000,
             "accion": "sumar"
+        },
+        "pez": {
+            "valor": 1700000,
+            "accion": "sumar"
         }
     }
 }
