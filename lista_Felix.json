@@ -222,6 +222,10 @@
         "auto": {
             "valor": 450000,
             "accion": "sumar"
+        },
+        "remefio": {
+            "valor": 427000,
+            "accion": "sumar"
         }
     }
 }
