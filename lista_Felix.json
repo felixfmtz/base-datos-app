@@ -118,6 +118,10 @@
         "farmacia ": {
             "valor": 140000,
             "accion": "sumar"
+        },
+        "asado": {
+            "valor": 78000,
+            "accion": "sumar"
         }
     }
 }
