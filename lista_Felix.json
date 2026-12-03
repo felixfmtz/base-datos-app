@@ -88,5 +88,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "laboratorio ": {
+            "valor": 700000,
+            "accion": "sumar"
+        }
+    }
 }
