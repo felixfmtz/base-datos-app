@@ -126,6 +126,10 @@
         "pez": {
             "valor": 1700000,
             "accion": "sumar"
+        },
+        "julio": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
