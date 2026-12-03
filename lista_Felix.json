@@ -30,6 +30,12 @@
         },
         "Carlos Garcete. 220.000*6. Mi": {
             "sigpago": "09\/12\/2026"
+        },
+        "Luis Arzamendia. 5.500.000. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 5500000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
