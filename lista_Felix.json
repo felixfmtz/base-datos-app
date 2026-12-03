@@ -92,6 +92,10 @@
         "laboratorio ": {
             "valor": 700000,
             "accion": "sumar"
+        },
+        "farmacia ": {
+            "valor": 140000,
+            "accion": "sumar"
         }
     }
 }
