@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "04\/12\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Matias Ugarte",
+                    "Deuda": "500.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "6",
+                    "Frecuencia": "Viernes",
+                    "Transferencia": "Si"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Liz Mabel Sosa. 330.000*6. Sa": {
             "NoTCuota": 0,
