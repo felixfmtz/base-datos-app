@@ -262,6 +262,12 @@
         },
         "Blas Martinez. 440.000*3": {
             "sigpago": "04\/12\/2026"
+        },
+        "Graciela Cardozo. 75.000*44": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 75000,
+            "TInteres": 0
         }
     },
     "Gastos": {
