@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "04\/12\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Isaias Castillo",
+                    "Deuda": "700.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "",
+                    "Frecuencia": "",
+                    "Transferencia": "Si"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Recordatorio 1. Gim. 1": {
             "NoTCuota": 0,
