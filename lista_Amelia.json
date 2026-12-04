@@ -20,6 +20,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "lunes"
+        },
+        "Carlos Alberto Benitez. 280.000*10. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 130000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
