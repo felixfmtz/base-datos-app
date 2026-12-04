@@ -11,6 +11,12 @@
         },
         "Vannia Martinez. 4.200.000": {
             "sigpago": "17\/12\/2026"
+        },
+        "Nelson Ayala Meza. 210.000*10. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 210000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
