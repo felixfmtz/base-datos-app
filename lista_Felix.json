@@ -125,5 +125,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "bruno": {
+            "valor": 3000000,
+            "accion": "sumar"
+        }
+    }
 }
