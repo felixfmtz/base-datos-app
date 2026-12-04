@@ -205,5 +205,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "piña ": {
+            "valor": 20000,
+            "accion": "sumar"
+        }
+    }
 }
