@@ -62,6 +62,12 @@
             "NoTInteres": 50000,
             "TCuota": 0,
             "TInteres": 50000
+        },
+        "Roman Flores. 220.000*6. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 400000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
