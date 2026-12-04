@@ -251,6 +251,10 @@
         "piña ": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "pipoca ": {
+            "valor": 28000,
+            "accion": "sumar"
         }
     }
 }
