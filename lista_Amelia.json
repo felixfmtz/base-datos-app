@@ -226,6 +226,10 @@
         "internet ": {
             "valor": 255000,
             "accion": "sumar"
+        },
+        "obra ": {
+            "valor": 6075000,
+            "accion": "sumar"
         }
     }
 }
