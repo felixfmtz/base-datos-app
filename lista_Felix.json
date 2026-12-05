@@ -237,6 +237,10 @@
         "gomeros": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "pan": {
+            "valor": 44000,
+            "accion": "sumar"
         }
     }
 }
