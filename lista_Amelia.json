@@ -168,5 +168,10 @@
             "TInteres": 100000
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "mandioca": {
+            "valor": 20000,
+            "accion": "sumar"
+        }
+    }
 }
