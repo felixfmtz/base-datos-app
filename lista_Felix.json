@@ -253,6 +253,10 @@
         "agua": {
             "valor": 58000,
             "accion": "sumar"
+        },
+        "kitadol": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
