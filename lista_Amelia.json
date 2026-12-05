@@ -222,6 +222,10 @@
         "mandioca": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "internet ": {
+            "valor": 255000,
+            "accion": "sumar"
         }
     }
 }
