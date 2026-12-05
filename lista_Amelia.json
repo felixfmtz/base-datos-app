@@ -297,6 +297,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "5 pa"
+        },
+        "Vicente Cantero. 350.000*10. Sa. C1": {
+            "NoTCuota": 350000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
