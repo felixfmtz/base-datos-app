@@ -403,7 +403,7 @@
         "Julia Riquelme. Ismael. 5.500.000": {
             "NoTCuota": 1300000,
             "NoTInteres": 0,
-            "TCuota": 0,
+            "TCuota": 300000,
             "TInteres": 0
         }
     },
