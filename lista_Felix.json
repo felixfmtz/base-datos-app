@@ -45,6 +45,12 @@
         },
         "Rocio Rosana Duarte. 1.200.000*2": {
             "sigpago": "09\/12\/2026"
+        },
+        "Wilner Peralta. 210.000*10. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 210000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
