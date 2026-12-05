@@ -69,7 +69,11 @@
             "TInteres": 0
         },
         "Rosalba Gonzalez Duarte. 30.000*24": {
-            "sigpago": "09\/12\/2026"
+            "sigpago": "09\/12\/2026",
+            "NoTCuota": 30000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         },
         "Liliana Lugo. 210.000*10. Sa": {
             "sigpago": "10\/12\/2026"
