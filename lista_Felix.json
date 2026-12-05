@@ -103,5 +103,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "colo": {
+            "valor": 2460000,
+            "accion": "sumar"
+        }
+    }
 }
