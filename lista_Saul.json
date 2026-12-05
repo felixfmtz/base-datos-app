@@ -79,6 +79,12 @@
             "NoTInteres": 0,
             "TCuota": 660000,
             "TInteres": 0
+        },
+        "Antonia Baez. 110.000*6. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 110000,
+            "TInteres": 0
         }
     },
     "Gastos": {
