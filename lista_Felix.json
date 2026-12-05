@@ -193,6 +193,10 @@
         "colo": {
             "valor": 2460000,
             "accion": "sumar"
+        },
+        "gomeros": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
