@@ -1,134 +1,13 @@
 {
-    "fecha_ultimo_guardado": "04\/12\/2026",
-    "cuentas": [
-        {
-            "seccion": "Crear cuenta",
-            "items": [
-                {
-                    "nombreOriginal": "Isaias Castillo",
-                    "Deuda": "700.000",
-                    "Garante": "Sin Garante",
-                    "NCuotas": "",
-                    "Frecuencia": "",
-                    "Transferencia": "Si"
-                },
-                {
-                    "nombreOriginal": "Perla Fernandez",
-                    "Deuda": "1.000.000",
-                    "Garante": "Sin Garante",
-                    "NCuotas": "6",
-                    "Frecuencia": "Lunes",
-                    "Transferencia": "No"
-                },
-                {
-                    "nombreOriginal": "Mabel Villalba",
-                    "Deuda": "4.000.000",
-                    "Garante": "Sin Garante",
-                    "NCuotas": "10",
-                    "Frecuencia": "Lunes",
-                    "Transferencia": "No"
-                }
-            ]
-        },
-        {
-            "seccion": "Pedido",
-            "items": [
-                {
-                    "nombreOriginal": "Gladys Cocco",
-                    "dia": "Sa"
-                }
-            ]
-        }
-    ],
+    "fecha_ultimo_guardado": "05\/12\/2026",
+    "cuentas": [],
     "Pagos": {
-        "Recordatorio 1. Gim. 1": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0,
-            "sigpago": "Pagado"
-        },
-        "Vannia Martinez. 4.200.000": {
-            "sigpago": "17\/12\/2026"
-        },
-        "Nelson Ayala Meza. 210.000*10. Vi": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 210000,
-            "TInteres": 0
-        },
-        "Pedro Franco. 700.000*10. Mi": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 700000,
-            "TInteres": 0
-        },
-        "Pedro Silva. 600.000. C3": {
-            "NoTCuota": 0,
-            "NoTInteres": 100000,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Hugo Caceres. Olier. C1. 480.000": {
-            "NoTCuota": 0,
-            "NoTInteres": 80000,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Hugo Caceres. Olier. 105.000*4": {
-            "sigpago": "07\/12\/2026",
-            "NoTCuota": 0,
-            "NoTInteres": 30000,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Ruth. Olier. Qui. C1. 300.000*2": {
-            "NoTCuota": 0,
-            "NoTInteres": 50000,
-            "TCuota": 0,
-            "TInteres": 50000
-        },
-        "Roman Flores. 220.000*6. Ju": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 400000,
-            "TInteres": 0
-        },
-        "Eliane Marisol Colman. 330.000*6. Vi": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 330000,
-            "TInteres": 0
-        },
-        "Wilner Castillo. 1.200.000": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 200000
-        },
-        "Hugo Marmori. 1.200.000. C2": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 200000
-        },
         "Eliane Mariela Colman. 476.000*10. Vi": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 300000,
-            "TInteres": 0
-        },
-        "Mabel Villalba. 880.000*6. Lu": {
-            "NoTCuota": 880000,
-            "NoTInteres": 0,
-            "TCuota": 0,
+            "TCuota": 150000,
             "TInteres": 0
         }
     },
-    "Gastos": {
-        "bruno": {
-            "valor": 3000000,
-            "accion": "sumar"
-        }
-    }
+    "Gastos": {}
 }
