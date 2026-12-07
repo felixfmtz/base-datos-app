@@ -312,6 +312,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "jueves"
+        },
+        "Maria Elizabeth Gonzalez. 60.000*44": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 60000,
+            "TInteres": 0
         }
     },
     "Gastos": {
