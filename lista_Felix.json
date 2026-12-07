@@ -208,6 +208,10 @@
         "puerta": {
             "valor": 2750000,
             "accion": "sumar"
+        },
+        "comicion ": {
+            "valor": 400000,
+            "accion": "sumar"
         }
     }
 }
