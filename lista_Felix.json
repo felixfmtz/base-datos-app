@@ -29,6 +29,12 @@
         },
         "Antonio Gonzalez. 350.000*4": {
             "sigpago": "11\/12\/2026"
+        },
+        "Taiane Dos Santos. 600.000*6. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 600000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
