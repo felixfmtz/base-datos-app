@@ -198,6 +198,10 @@
         "farna": {
             "valor": 34000,
             "accion": "sumar"
+        },
+        "puerta": {
+            "valor": 2750000,
+            "accion": "sumar"
         }
     }
 }
