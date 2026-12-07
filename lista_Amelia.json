@@ -540,6 +540,10 @@
         "banana": {
             "valor": 16000,
             "accion": "sumar"
+        },
+        "fruta ": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
