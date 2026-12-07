@@ -152,5 +152,10 @@
             "TInteres": 60000
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "farna": {
+            "valor": 34000,
+            "accion": "sumar"
+        }
+    }
 }
