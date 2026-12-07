@@ -342,6 +342,10 @@
         "comicion ": {
             "valor": 400000,
             "accion": "sumar"
+        },
+        "kitadol": {
+            "valor": 15000,
+            "accion": "sumar"
         }
     }
 }
