@@ -53,6 +53,12 @@
         },
         "Alfredo Castillo. 2.160.000": {
             "sigpago": "15\/12\/2026"
+        },
+        "Ignacio Insfran. 420.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 70000
         }
     },
     "Gastos": {}
