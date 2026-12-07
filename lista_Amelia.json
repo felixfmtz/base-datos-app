@@ -265,6 +265,10 @@
         "casa ": {
             "valor": 50000,
             "accion": "sumar"
+        },
+        "carne": {
+            "valor": 730000,
+            "accion": "sumar"
         }
     }
 }
