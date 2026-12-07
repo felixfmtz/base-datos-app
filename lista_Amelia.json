@@ -456,6 +456,10 @@
         "carne": {
             "valor": 730000,
             "accion": "sumar"
+        },
+        "banana": {
+            "valor": 16000,
+            "accion": "sumar"
         }
     }
 }
