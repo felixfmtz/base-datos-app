@@ -126,5 +126,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "gomeria": {
+            "valor": 20000,
+            "accion": "sumar"
+        }
+    }
 }
