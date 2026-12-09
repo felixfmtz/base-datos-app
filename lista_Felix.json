@@ -19,6 +19,12 @@
         },
         "Luis Garcia. 560.000*5": {
             "sigpago": "18\/12\/2026"
+        },
+        "Susana de Leite. Pablo. 440.000*6. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 440000,
+            "TInteres": 0
         }
     },
     "Gastos": {
