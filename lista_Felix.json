@@ -37,6 +37,12 @@
         },
         "Hugo Careres. Olier. 260.000*3": {
             "sigpago": "12\/12\/2026"
+        },
+        "Hugo Careres. Olier. 300.000*2. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 50000,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
