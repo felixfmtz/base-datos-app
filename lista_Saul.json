@@ -164,6 +164,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "en 4"
+        },
+        "Reinaldo Riquelme. 440.000*6. Ma": {
+            "NoTCuota": 440000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
