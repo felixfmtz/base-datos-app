@@ -206,6 +206,10 @@
         "electro": {
             "valor": 250000,
             "accion": "sumar"
+        },
+        "bruno 2": {
+            "valor": 500000,
+            "accion": "sumar"
         }
     }
 }
