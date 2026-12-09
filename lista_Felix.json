@@ -202,6 +202,10 @@
         "boli": {
             "valor": 4000,
             "accion": "sumar"
+        },
+        "electro": {
+            "valor": 250000,
+            "accion": "sumar"
         }
     }
 }
