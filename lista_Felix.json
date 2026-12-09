@@ -21,6 +21,10 @@
         "comida ": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "boli": {
+            "valor": 4000,
+            "accion": "sumar"
         }
     }
 }
