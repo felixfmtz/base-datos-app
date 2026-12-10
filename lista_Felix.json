@@ -245,6 +245,10 @@
         "sa": {
             "valor": 80000,
             "accion": "sumar"
+        },
+        "comicion ": {
+            "valor": 100000,
+            "accion": "sumar"
         }
     }
 }
