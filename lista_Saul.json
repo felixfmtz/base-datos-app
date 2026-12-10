@@ -40,6 +40,12 @@
         },
         "Mabel Villalba. 660.000*6. Mi": {
             "sigpago": "12\/12\/2026"
+        },
+        "Ignacio Melgarejo. 20.000*33. C1": {
+            "NoTCuota": 20000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
