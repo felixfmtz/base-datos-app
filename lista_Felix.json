@@ -108,20 +108,20 @@
         "Elsa Cañete. 30.000*44": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
+            "TCuota": 60000,
+            "TInteres": 10000
         },
         "Elsa Cañete. 60.000*44": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 60000,
-            "TInteres": 10000
+            "TCuota": 0,
+            "TInteres": 0
         },
         "Elsa Cañete. 90.000*44": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 90000,
-            "TInteres": 10000
+            "TCuota": 0,
+            "TInteres": 0
         },
         "Hugo Caceres. Olier. C2. 480.000": {
             "sigpago": "12\/12\/2026"
