@@ -174,6 +174,10 @@
         "saul": {
             "valor": 1500000,
             "accion": "sumar"
+        },
+        "sa": {
+            "valor": 80000,
+            "accion": "sumar"
         }
     }
 }
