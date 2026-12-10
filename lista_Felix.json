@@ -19,6 +19,14 @@
                     "NCuotas": "1",
                     "Frecuencia": "Lunes",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Cristobal Muñoz",
+                    "Deuda": "1.250.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "6",
+                    "Frecuencia": "Miércoles",
+                    "Transferencia": "No"
                 }
             ]
         }
@@ -87,7 +95,11 @@
             "sigpago": "12\/12\/2026"
         },
         "Ruth. Olier. Qui. C1. 300.000*2": {
-            "sigpago": "12\/12\/2026"
+            "sigpago": "12\/12\/2026",
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 10000
         }
     },
     "Gastos": {}
