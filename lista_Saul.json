@@ -97,6 +97,12 @@
         },
         "Floida Gimenez. 140.000*10. Ju": {
             "sigpago": "12\/12\/2026"
+        },
+        "Maria Flores. 350.000*3": {
+            "NoTCuota": 350000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
