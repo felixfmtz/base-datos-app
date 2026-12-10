@@ -119,5 +119,10 @@
             "sigpago": "12\/12\/2026"
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "cuentas": {
+            "valor": 1836000,
+            "accion": "sumar"
+        }
+    }
 }
