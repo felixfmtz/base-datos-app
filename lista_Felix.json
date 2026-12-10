@@ -36,6 +36,12 @@
         },
         "Digna Lopez. Hijo. 440.000*3": {
             "sigpago": "12\/12\/2026"
+        },
+        "Alfredo Castillo. 1.800.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 300000
         }
     },
     "Gastos": {}
