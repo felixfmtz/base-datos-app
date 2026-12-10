@@ -188,6 +188,10 @@
         "entregado ": {
             "valor": 1205000,
             "accion": "sumar"
+        },
+        "real": {
+            "valor": 365000,
+            "accion": "sumar"
         }
     }
 }
