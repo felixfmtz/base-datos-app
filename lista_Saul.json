@@ -100,6 +100,10 @@
         "comutilbe ": {
             "valor": 280000,
             "accion": "sumar"
+        },
+        "entregado ": {
+            "valor": 1205000,
+            "accion": "sumar"
         }
     }
 }
