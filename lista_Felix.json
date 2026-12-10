@@ -233,6 +233,12 @@
             "NoTInteres": 0,
             "TCuota": 70000,
             "TInteres": 0
+        },
+        "Lourdes Arce. Cel a17. 200.000*21. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 200000,
+            "TInteres": 0
         }
     },
     "Gastos": {
