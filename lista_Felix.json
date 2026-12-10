@@ -146,6 +146,10 @@
         "cuentas": {
             "valor": 1836000,
             "accion": "sumar"
+        },
+        "perro": {
+            "valor": 428000,
+            "accion": "sumar"
         }
     }
 }
