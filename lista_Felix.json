@@ -215,6 +215,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "coreegir"
+        },
+        "Derlis Pintos. Tv. 100.000*35. Vi": {
+            "NoTCuota": 25000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
