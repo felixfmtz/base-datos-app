@@ -30,6 +30,9 @@
             "NoTInteres": 0,
             "TCuota": 1200000,
             "TInteres": 0
+        },
+        "Pedro Silva. 600.000. C1": {
+            "sigpago": "17\/12\/2026"
         }
     },
     "Gastos": {}
