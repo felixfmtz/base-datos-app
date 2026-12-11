@@ -122,6 +122,12 @@
             "NoTInteres": 0,
             "TCuota": 310000,
             "TInteres": 0
+        },
+        "Angel Retamozo. 1.400.000*2": {
+            "NoTCuota": 1400000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
