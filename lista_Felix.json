@@ -178,6 +178,10 @@
         "vete": {
             "valor": 150000,
             "accion": "sumar"
+        },
+        "rem": {
+            "valor": 72000,
+            "accion": "sumar"
         }
     }
 }
