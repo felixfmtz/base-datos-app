@@ -99,6 +99,10 @@
         "hipoglos": {
             "valor": 26000,
             "accion": "sumar"
+        },
+        "basura": {
+            "valor": 80000,
+            "accion": "sumar"
         }
     }
 }
