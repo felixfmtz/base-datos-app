@@ -41,6 +41,10 @@
         "remedio": {
             "valor": 70000,
             "accion": "sumar"
+        },
+        "tesai": {
+            "valor": 250000,
+            "accion": "sumar"
         }
     }
 }
