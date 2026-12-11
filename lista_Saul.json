@@ -184,6 +184,10 @@
         "entregado ": {
             "valor": 3030000,
             "accion": "sumar"
+        },
+        "guante": {
+            "valor": 35000,
+            "accion": "sumar"
         }
     }
 }
