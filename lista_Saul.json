@@ -2,12 +2,8 @@
     "fecha_ultimo_guardado": "11\/12\/2026",
     "cuentas": [],
     "Pagos": {
-        "Claudelina Maldonado. 220.000*6. Ju": {
-            "NoTCuota": 0,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0,
-            "Error": "en 10 pagos"
+        "Liz Karina Bogado. 220.000*6. Vi": {
+            "sigpago": "15\/12\/2026"
         }
     },
     "Gastos": {}
