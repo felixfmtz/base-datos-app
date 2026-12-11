@@ -144,6 +144,10 @@
         "pendrive": {
             "valor": 200000,
             "accion": "sumar"
+        },
+        "gato": {
+            "valor": 40000,
+            "accion": "sumar"
         }
     }
 }
