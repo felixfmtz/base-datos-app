@@ -14,6 +14,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "en 10 pagos"
+        },
+        "Norma Beatriz Blanco. 98.000*10. Sa": {
+            "sigpago": "19\/12\/2026"
         }
     },
     "Gastos": {}
