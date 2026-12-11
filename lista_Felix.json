@@ -59,6 +59,10 @@
         "tesai": {
             "valor": 250000,
             "accion": "sumar"
+        },
+        "hipoglos": {
+            "valor": 26000,
+            "accion": "sumar"
         }
     }
 }
