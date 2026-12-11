@@ -237,5 +237,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "planta ": {
+            "valor": 100000,
+            "accion": "sumar"
+        }
+    }
 }
