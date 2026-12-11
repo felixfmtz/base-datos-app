@@ -74,6 +74,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "300 por 2"
+        },
+        "Jose Ovidio Cardozo. 20.000*33": {
+            "NoTCuota": 20000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
