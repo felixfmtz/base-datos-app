@@ -73,6 +73,12 @@
             "NoTInteres": 0,
             "TCuota": 100000,
             "TInteres": 0
+        },
+        "Gloria Martinez. 7.200.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 6000000,
+            "TInteres": 0
         }
     },
     "Gastos": {
