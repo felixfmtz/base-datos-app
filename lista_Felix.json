@@ -104,6 +104,12 @@
         },
         "Wilner Castillo. 2.400.000": {
             "sigpago": "14\/12\/2026"
+        },
+        "Claudelina Lopez. Heladera prae. 100.000*25. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 100000,
+            "TInteres": 0
         }
     },
     "Gastos": {
