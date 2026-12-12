@@ -23,6 +23,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "sigpago": "Pagado"
+        },
+        "Norma Beatriz Blanco. 98.000*10. Sa": {
+            "sigpago": "16\/12\/2026"
         }
     },
     "Gastos": {}
