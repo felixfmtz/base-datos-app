@@ -258,6 +258,10 @@
         "pam": {
             "valor": 96000,
             "accion": "sumar"
+        },
+        "vete": {
+            "valor": 150000,
+            "accion": "sumar"
         }
     }
 }
