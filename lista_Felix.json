@@ -127,7 +127,17 @@
             "TInteres": 0
         },
         "Sixto Villalba. 220.000*3. C1": {
-            "sigpago": "16\/12\/2026"
+            "sigpago": "16\/12\/2026",
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 50000
+        },
+        "Maria Gregoria Florentin. 220.000*6. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {
