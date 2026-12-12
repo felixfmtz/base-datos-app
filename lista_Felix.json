@@ -229,6 +229,10 @@
         "obra": {
             "valor": 2160000,
             "accion": "sumar"
+        },
+        "aire": {
+            "valor": 2720000,
+            "accion": "sumar"
         }
     }
 }
