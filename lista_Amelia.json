@@ -43,6 +43,14 @@
                     "NCuotas": "5",
                     "Frecuencia": "",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Ronda",
+                    "Deuda": "1.200.000",
+                    "Garante": "ariel",
+                    "NCuotas": "1",
+                    "Frecuencia": "Mensual",
+                    "Transferencia": "No"
                 }
             ]
         }
