@@ -115,5 +115,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "fama": {
+            "valor": 76000,
+            "accion": "sumar"
+        }
+    }
 }
