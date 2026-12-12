@@ -59,6 +59,12 @@
             "NoTInteres": 0,
             "TCuota": 160000,
             "TInteres": 0
+        },
+        "Sixto Baez. Moto. 150.000*92. Sa": {
+            "NoTCuota": 150000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
