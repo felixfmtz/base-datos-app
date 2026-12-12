@@ -164,6 +164,10 @@
         "fama": {
             "valor": 76000,
             "accion": "sumar"
+        },
+        "obra": {
+            "valor": 2160000,
+            "accion": "sumar"
         }
     }
 }
