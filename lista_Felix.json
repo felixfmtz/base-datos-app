@@ -242,6 +242,10 @@
         "aire": {
             "valor": 2720000,
             "accion": "sumar"
+        },
+        "pam": {
+            "valor": 96000,
+            "accion": "sumar"
         }
     }
 }
