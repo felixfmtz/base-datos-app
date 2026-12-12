@@ -240,6 +240,10 @@
         "entregado ": {
             "valor": 1185000,
             "accion": "sumar"
+        },
+        "saul": {
+            "valor": 400000,
+            "accion": "sumar"
         }
     }
 }
