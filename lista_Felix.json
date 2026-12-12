@@ -35,6 +35,13 @@
         },
         "Mirna Peralta. 220.000*6. Sa. C1": {
             "sigpago": "15\/12\/2026"
+        },
+        "Pascual Martinez Ramirez. 2.100.000. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "en 10 pagos"
         }
     },
     "Gastos": {}
