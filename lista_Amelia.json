@@ -45,6 +45,12 @@
             "NoTInteres": 0,
             "TCuota": 150000,
             "TInteres": 0
+        },
+        "Fredy Pintos. 220.000*6. Sa": {
+            "NoTCuota": 500000,
+            "NoTInteres": 0,
+            "TCuota": 160000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
