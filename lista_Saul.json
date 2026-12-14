@@ -152,6 +152,10 @@
         "entregado ": {
             "valor": 3040000,
             "accion": "sumar"
+        },
+        "en": {
+            "valor": 900000,
+            "accion": "sumar"
         }
     }
 }
