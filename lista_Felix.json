@@ -19,6 +19,9 @@
             "NoTInteres": 0,
             "TCuota": 90000,
             "TInteres": 0
+        },
+        "Bienvenido Martinez. 840.000*5": {
+            "sigpago": "19\/12\/2026"
         }
     },
     "Gastos": {}
