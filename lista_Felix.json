@@ -172,6 +172,10 @@
         "farma": {
             "valor": 113000,
             "accion": "sumar"
+        },
+        "hoja": {
+            "valor": 26000,
+            "accion": "sumar"
         }
     }
 }
