@@ -313,6 +313,12 @@
         },
         "Angelina Elizabeth Lopez. 660.000*3": {
             "sigpago": "21\/12\/2026"
+        },
+        "Evangelista Ortiz. 450.000*4. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 450000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
