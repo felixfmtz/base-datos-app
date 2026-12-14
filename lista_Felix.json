@@ -25,6 +25,12 @@
         },
         "Eliane Mariela Colman. 476.000*10. Vi": {
             "sigpago": "18\/12\/2026"
+        },
+        "Maria Romina Sosa. 280.000*10. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 20000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
