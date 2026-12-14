@@ -138,7 +138,18 @@
         },
         "Digna Lopez. Hijo. 440.000*3": {
             "sigpago": "26\/12\/2026"
+        },
+        "Abelina Peralta. Sofia aquino. 110.000*6. Sa": {
+            "NoTCuota": 220000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "farma": {
+            "valor": 113000,
+            "accion": "sumar"
+        }
+    }
 }
