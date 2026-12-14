@@ -116,6 +116,12 @@
         },
         "Felicia Zarza. 110.000. Lu": {
             "sigpago": "16\/12\/2026"
+        },
+        "Vidalia Gaete. Aire Condicionado. 200.000*15": {
+            "NoTCuota": 200000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
