@@ -37,6 +37,12 @@
         },
         "Claudelina Lopez. Natasha. 110.000*6. Vi": {
             "sigpago": "15\/12\/2026"
+        },
+        "Juana Fariña. 220.000*6. Sa. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
