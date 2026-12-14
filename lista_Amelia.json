@@ -396,7 +396,17 @@
             "TInteres": 0
         },
         "Juan Alberto Venialgo. 4.000.000*6. Lu": {
-            "sigpago": "18\/12\/2026"
+            "sigpago": "18\/12\/2026",
+            "NoTCuota": 1500000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
+        },
+        "Omar Penayo. 140.000*10. Sa": {
+            "NoTCuota": 140000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
