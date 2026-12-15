@@ -16,6 +16,12 @@
         },
         "Marian Cristina Duarte. 280.000*5": {
             "sigpago": "18\/12\/2026"
+        },
+        "Wilner Castillo. 1.200.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1200000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
