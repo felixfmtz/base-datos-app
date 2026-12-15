@@ -118,6 +118,10 @@
         "alicate ": {
             "valor": 30000,
             "accion": "sumar"
+        },
+        "comicion ": {
+            "valor": 150000,
+            "accion": "sumar"
         }
     }
 }
