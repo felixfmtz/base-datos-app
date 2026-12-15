@@ -108,6 +108,12 @@
         },
         "Alfredo Castillo. 2.160.000": {
             "sigpago": "18\/12\/2026"
+        },
+        "Leticia Alfonzo. 350.000*10. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 400000,
+            "TInteres": 0
         }
     },
     "Gastos": {
