@@ -68,6 +68,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "sigpago": "Pagado"
+        },
+        "Blas Sosa. Esposa. 1.200.000": {
+            "sigpago": "23\/12\/2026"
         }
     },
     "Gastos": {
