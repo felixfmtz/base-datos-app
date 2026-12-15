@@ -48,6 +48,13 @@
             "NoTInteres": 0,
             "TCuota": 1920000,
             "TInteres": 0
+        },
+        "Jesica Figueredo. Marido. 150.000*4. Ma": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "miercoles"
         }
     },
     "Gastos": {}
