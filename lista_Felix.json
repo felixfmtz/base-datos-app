@@ -74,6 +74,12 @@
         },
         "Hugo Marmori. 1.200.000. C2": {
             "sigpago": "18\/12\/2026"
+        },
+        "Claudelina Lopez. Natasha. 110.000*6. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 110000,
+            "TInteres": 0
         }
     },
     "Gastos": {
