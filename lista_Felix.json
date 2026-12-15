@@ -114,6 +114,10 @@
         "equi": {
             "valor": 260000,
             "accion": "sumar"
+        },
+        "alicate ": {
+            "valor": 30000,
+            "accion": "sumar"
         }
     }
 }
