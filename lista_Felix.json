@@ -28,6 +28,12 @@
             "NoTInteres": 0,
             "TCuota": 2400000,
             "TInteres": 0
+        },
+        "Wilner Castillo. 1.920.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1920000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
