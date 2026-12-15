@@ -71,6 +71,10 @@
         "fideo": {
             "valor": 30000,
             "accion": "sumar"
+        },
+        "equi": {
+            "valor": 260000,
+            "accion": "sumar"
         }
     }
 }
