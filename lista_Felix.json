@@ -57,5 +57,10 @@
             "Error": "miercoles"
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "fide": {
+            "valor": 65000,
+            "accion": "sumar"
+        }
+    }
 }
