@@ -190,6 +190,10 @@
         "pizza": {
             "valor": 200000,
             "accion": "sumar"
+        },
+        "cepillo": {
+            "valor": 10000,
+            "accion": "sumar"
         }
     }
 }
