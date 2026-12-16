@@ -10,6 +10,12 @@
         },
         "Felicia Zarza. 110.000. Lu": {
             "sigpago": "23\/12\/2026"
+        },
+        "Karen Gonzalez. 700.000*5": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 700000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
