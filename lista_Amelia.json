@@ -173,6 +173,10 @@
         "banana": {
             "valor": 10000,
             "accion": "sumar"
+        },
+        "panta": {
+            "valor": 180000,
+            "accion": "sumar"
         }
     }
 }
