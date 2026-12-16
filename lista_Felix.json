@@ -89,6 +89,12 @@
             "NoTInteres": 0,
             "TCuota": 2340000,
             "TInteres": 0
+        },
+        "Neri Benitez. 220.000*6. Mi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {
