@@ -127,6 +127,12 @@
             "NoTInteres": 0,
             "TCuota": 110000,
             "TInteres": 0
+        },
+        "Mirian Cardozo. Cristian. 330.000*6. Sa": {
+            "NoTCuota": 510000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
