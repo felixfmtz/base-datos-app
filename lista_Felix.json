@@ -194,6 +194,14 @@
         "cepillo": {
             "valor": 10000,
             "accion": "sumar"
+        },
+        "dolar": {
+            "valor": 600000,
+            "accion": "sumar"
+        },
+        "carbe": {
+            "valor": 72000,
+            "accion": "sumar"
         }
     }
 }
