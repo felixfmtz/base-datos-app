@@ -161,6 +161,10 @@
         "entregado ": {
             "valor": 1420000,
             "accion": "sumar"
+        },
+        "gomeria ": {
+            "valor": 30000,
+            "accion": "sumar"
         }
     }
 }
