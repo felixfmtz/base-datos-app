@@ -17,6 +17,12 @@
         },
         "Carlos Garcete. 220.000*6. Mi": {
             "sigpago": "21\/12\/2026"
+        },
+        "Antonio Gonzalez. Cel Poco C71. 100.000*17. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 100000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
