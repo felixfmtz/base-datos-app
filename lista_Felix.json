@@ -73,6 +73,13 @@
         },
         "Hugo Careres. Olier. 260.000*3": {
             "sigpago": "19\/12\/2026"
+        },
+        "Bruno Davalos. 300.000*2": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "en 3 pagos"
         }
     },
     "Gastos": {}
