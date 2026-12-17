@@ -36,6 +36,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "sigpago": "Pagado"
+        },
+        "Ruth. Olier. Qui. C2. 300.000*2": {
+            "sigpago": "19\/12\/2026"
         }
     },
     "Gastos": {}
