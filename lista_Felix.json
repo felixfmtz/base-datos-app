@@ -96,5 +96,10 @@
             "Error": "en 3 pagos"
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "obra": {
+            "valor": 10000,
+            "accion": "sumar"
+        }
+    }
 }
