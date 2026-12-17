@@ -82,6 +82,10 @@
         "comutilbe ": {
             "valor": 280000,
             "accion": "sumar"
+        },
+        "bateria": {
+            "valor": 10000,
+            "accion": "sumar"
         }
     }
 }
