@@ -8,6 +8,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "sigpago": "Pagado"
+        },
+        "Sonia Amarilla. 220.000*6. Sa": {
+            "sigpago": "19\/12\/2026"
         }
     },
     "Gastos": {}
