@@ -177,6 +177,10 @@
         "obra": {
             "valor": 10000,
             "accion": "sumar"
+        },
+        "gasto": {
+            "valor": 147000,
+            "accion": "sumar"
         }
     }
 }
