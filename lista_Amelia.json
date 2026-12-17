@@ -249,5 +249,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "sandía ": {
+            "valor": 15000,
+            "accion": "sumar"
+        }
+    }
 }
