@@ -103,6 +103,12 @@
         },
         "Claudelina Lopez. Tv 43 Tokyo. 100.000*23. Ju": {
             "sigpago": "19\/12\/2026"
+        },
+        "Ordonia Davalos. 50.000*24": {
+            "NoTCuota": 50000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
