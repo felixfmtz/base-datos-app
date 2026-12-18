@@ -37,6 +37,12 @@
             "NoTInteres": 0,
             "TCuota": 1516000,
             "TInteres": 0
+        },
+        "Cesar Solis. 180.000*10. Mi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1800000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
