@@ -169,6 +169,12 @@
             "NoTInteres": 0,
             "TCuota": 360000,
             "TInteres": 0
+        },
+        "Vannia Martinez. 4.200.000": {
+            "NoTCuota": 4200000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
