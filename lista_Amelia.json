@@ -10,6 +10,12 @@
         },
         "Blas Martinez. 440.000*3": {
             "sigpago": "07\/01\/2027"
+        },
+        "Crispin Rolon. 140.000*10. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 140000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
