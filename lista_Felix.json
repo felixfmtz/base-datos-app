@@ -251,6 +251,10 @@
         "remedio": {
             "valor": 78000,
             "accion": "sumar"
+        },
+        "saul": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
