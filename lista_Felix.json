@@ -71,6 +71,12 @@
             "NoTInteres": 0,
             "TCuota": 110000,
             "TInteres": 0
+        },
+        "Rosalino Benitez. 1.600.000. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1600000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
