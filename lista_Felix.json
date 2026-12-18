@@ -102,6 +102,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "en 10 pagos"
+        },
+        "Nelva Colman. 350.000*8. Vi": {
+            "sigpago": "21\/12\/2026"
         }
     },
     "Gastos": {}
