@@ -25,6 +25,12 @@
         },
         "Liz Karina Bogado. 220.000*6. Vi": {
             "sigpago": "22\/12\/2026"
+        },
+        "Gedalia DelValle. 180.000*30": {
+            "NoTCuota": 180000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
