@@ -222,6 +222,10 @@
         "aceite": {
             "valor": 40000,
             "accion": "sumar"
+        },
+        "auto": {
+            "valor": 700000,
+            "accion": "sumar"
         }
     }
 }
