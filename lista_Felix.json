@@ -218,6 +218,10 @@
         "piola": {
             "valor": 30000,
             "accion": "sumar"
+        },
+        "aceite": {
+            "valor": 40000,
+            "accion": "sumar"
         }
     }
 }
