@@ -229,6 +229,12 @@
         },
         "Marian Cristina Duarte. 280.000*5": {
             "sigpago": "21\/12\/2026"
+        },
+        "Paola Insfran. 110.000. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 110000,
+            "TInteres": 20000
         }
     },
     "Gastos": {
