@@ -260,7 +260,17 @@
             "TInteres": 0
         },
         "Victor Gimenez. 100.000*30. Sa": {
-            "sigpago": "26\/12\/2026"
+            "sigpago": "26\/12\/2026",
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 100000,
+            "TInteres": 0
+        },
+        "Rosalba Gonzalez Duarte. 30.000*24": {
+            "NoTCuota": 60000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
