@@ -181,6 +181,10 @@
         "entregado ": {
             "valor": 1170000,
             "accion": "sumar"
+        },
+        "saul": {
+            "valor": 970000,
+            "accion": "sumar"
         }
     }
 }
