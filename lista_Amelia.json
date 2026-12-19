@@ -215,5 +215,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "obra ": {
+            "valor": 500000,
+            "accion": "sumar"
+        }
+    }
 }
