@@ -15,6 +15,13 @@
             ]
         }
     ],
-    "Pagos": {},
+    "Pagos": {
+        "Jose Ovidio Cardozo. 220.000*6. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 180000,
+            "TInteres": 0
+        }
+    },
     "Gastos": {}
 }
