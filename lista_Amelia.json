@@ -457,6 +457,10 @@
         "coleman": {
             "valor": 260000,
             "accion": "sumar"
+        },
+        "obra  2": {
+            "valor": 520000,
+            "accion": "sumar"
         }
     }
 }
