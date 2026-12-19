@@ -405,6 +405,10 @@
         "gomería  2": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "coleman": {
+            "valor": 260000,
+            "accion": "sumar"
         }
     }
 }
