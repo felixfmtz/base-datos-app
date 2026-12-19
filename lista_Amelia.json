@@ -159,6 +159,12 @@
             "NoTInteres": 0,
             "TCuota": 260000,
             "TInteres": 0
+        },
+        "Florencio Nuñez. 210.000*10. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 210000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
