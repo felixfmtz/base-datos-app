@@ -29,6 +29,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "pasar martes"
+        },
+        "Rolando Lopez. 440.000*3. C1": {
+            "NoTCuota": 440000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
