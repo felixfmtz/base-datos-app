@@ -295,6 +295,10 @@
         "gomería ": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "gomería  2": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
