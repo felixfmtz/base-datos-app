@@ -261,6 +261,10 @@
         "obra": {
             "valor": 260000,
             "accion": "sumar"
+        },
+        "gomería ": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
