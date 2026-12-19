@@ -435,6 +435,12 @@
             "NoTInteres": 0,
             "TCuota": 10000,
             "TInteres": 0
+        },
+        "Albañil Adelanto. Alan. 100.000. Sa": {
+            "NoTCuota": 100000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
