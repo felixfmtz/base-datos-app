@@ -399,5 +399,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "giro": {
+            "valor": 130000,
+            "accion": "sumar"
+        }
+    }
 }
