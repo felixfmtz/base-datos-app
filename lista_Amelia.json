@@ -465,6 +465,12 @@
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 100000
+        },
+        "Dario Rene Pintos. Jorge. 240.000. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 110000,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
