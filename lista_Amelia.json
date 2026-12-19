@@ -257,6 +257,10 @@
         "obra ": {
             "valor": 500000,
             "accion": "sumar"
+        },
+        "obra": {
+            "valor": 260000,
+            "accion": "sumar"
         }
     }
 }
