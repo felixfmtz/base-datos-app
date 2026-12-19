@@ -189,6 +189,12 @@
             "NoTInteres": 0,
             "TCuota": 60000,
             "TInteres": 0
+        },
+        "Leonarda Baez. Estela. 210.000*10. Ma": {
+            "NoTCuota": 400000,
+            "NoTInteres": 0,
+            "TCuota": 40000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
