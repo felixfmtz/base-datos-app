@@ -489,6 +489,12 @@
             "NoTInteres": 0,
             "TCuota": 130000,
             "TInteres": 0
+        },
+        "Dario Rene Pintos. Freddy. 1.200.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 300000,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
