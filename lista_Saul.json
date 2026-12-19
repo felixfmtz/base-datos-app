@@ -82,6 +82,12 @@
         },
         "Liliana Lugo. 210.000*10. Sa": {
             "sigpago": "22\/12\/2026"
+        },
+        "Rosalino Mendoza. 330.000*6. Vi": {
+            "NoTCuota": 120000,
+            "NoTInteres": 0,
+            "TCuota": 210000,
+            "TInteres": 0
         }
     },
     "Gastos": {
