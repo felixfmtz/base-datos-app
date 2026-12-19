@@ -323,6 +323,12 @@
             "NoTInteres": 30000,
             "TCuota": 0,
             "TInteres": 30000
+        },
+        "Delcia Castillo. 600.000. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 100000
         }
     },
     "Gastos": {}
