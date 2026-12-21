@@ -208,6 +208,10 @@
         "combustible ": {
             "valor": 330000,
             "accion": "sumar"
+        },
+        "maiz": {
+            "valor": 15000,
+            "accion": "sumar"
         }
     }
 }
