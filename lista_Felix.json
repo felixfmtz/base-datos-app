@@ -85,6 +85,15 @@
                     "Transferencia": "No"
                 }
             ]
+        },
+        {
+            "seccion": "Pedido",
+            "items": [
+                {
+                    "nombreOriginal": "Lourdes Arce",
+                    "dia": "Ma"
+                }
+            ]
         }
     ],
     "Pagos": {
