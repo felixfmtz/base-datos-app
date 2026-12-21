@@ -192,6 +192,10 @@
         "resl": {
             "valor": 100000,
             "accion": "sumar"
+        },
+        "entregado ": {
+            "valor": 3400000,
+            "accion": "sumar"
         }
     }
 }
