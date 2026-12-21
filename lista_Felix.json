@@ -43,6 +43,14 @@
                     "NCuotas": "10",
                     "Frecuencia": "Sábado",
                     "Transferencia": "Si"
+                },
+                {
+                    "nombreOriginal": "Maria Rolon",
+                    "Deuda": "3.500.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "5",
+                    "Frecuencia": "Quincenal",
+                    "Transferencia": "Si"
                 }
             ]
         }
@@ -115,6 +123,12 @@
             "NoTCuota": 0,
             "NoTInteres": 0,
             "TCuota": 140000,
+            "TInteres": 0
+        },
+        "Maria Romina Sosa. 280.000*10. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 280000,
             "TInteres": 0
         }
     },
