@@ -460,6 +460,10 @@
         "reducto ": {
             "valor": 2000000,
             "accion": "sumar"
+        },
+        "casa": {
+            "valor": 16000,
+            "accion": "sumar"
         }
     }
 }
