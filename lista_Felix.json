@@ -75,6 +75,14 @@
                     "NCuotas": "10",
                     "Frecuencia": "Miércoles",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Pedro Franco 2",
+                    "Deuda": "1.815.000",
+                    "Garante": "aire TOKYO 12000btu",
+                    "NCuotas": "28",
+                    "Frecuencia": "Miércoles",
+                    "Transferencia": "No"
                 }
             ]
         }
