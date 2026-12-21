@@ -51,6 +51,14 @@
                     "NCuotas": "5",
                     "Frecuencia": "Quincenal",
                     "Transferencia": "Si"
+                },
+                {
+                    "nombreOriginal": "Jaime rivas",
+                    "Deuda": "1.000.000",
+                    "Garante": "0973338986 6138391",
+                    "NCuotas": "7",
+                    "Frecuencia": "Miércoles",
+                    "Transferencia": "No"
                 }
             ]
         }
