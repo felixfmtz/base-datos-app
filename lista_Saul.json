@@ -188,6 +188,10 @@
         "combu ": {
             "valor": 280000,
             "accion": "sumar"
+        },
+        "resl": {
+            "valor": 100000,
+            "accion": "sumar"
         }
     }
 }
