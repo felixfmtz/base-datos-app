@@ -464,6 +464,10 @@
         "casa": {
             "valor": 16000,
             "accion": "sumar"
+        },
+        "agua cidra": {
+            "valor": 266000,
+            "accion": "sumar"
         }
     }
 }
