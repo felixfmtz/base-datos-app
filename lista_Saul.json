@@ -176,6 +176,12 @@
             "NoTInteres": 40000,
             "TCuota": 0,
             "TInteres": 0
+        },
+        "Leonidas Gimenez. Liz Raquel Gimenez. 200.000*7. Lu": {
+            "NoTCuota": 200000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {}
