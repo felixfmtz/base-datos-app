@@ -158,5 +158,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "comicion ": {
+            "valor": 150000,
+            "accion": "sumar"
+        }
+    }
 }
