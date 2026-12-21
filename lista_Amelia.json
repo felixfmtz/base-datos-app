@@ -208,6 +208,12 @@
             "NoTInteres": 0,
             "TCuota": 200000,
             "TInteres": 0
+        },
+        "Cynthia Carolina Baez. 15.000*44": {
+            "NoTCuota": 15000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
@@ -217,6 +223,10 @@
         },
         "maiz": {
             "valor": 15000,
+            "accion": "sumar"
+        },
+        "reducto ": {
+            "valor": 2000000,
             "accion": "sumar"
         }
     }
