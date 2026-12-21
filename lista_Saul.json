@@ -287,6 +287,12 @@
         },
         "Fabiana Lopez. 140.000*10. Sa": {
             "sigpago": "23\/12\/2026"
+        },
+        "Isabelina Villarreal. 140.000*10. Sa": {
+            "NoTCuota": 140000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
