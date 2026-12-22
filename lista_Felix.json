@@ -104,6 +104,10 @@
         "combu": {
             "valor": 500000,
             "accion": "sumar"
+        },
+        "telefono ": {
+            "valor": 415000,
+            "accion": "sumar"
         }
     }
 }
