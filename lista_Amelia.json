@@ -94,5 +94,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "huevo ": {
+            "valor": 33000,
+            "accion": "sumar"
+        }
+    }
 }
