@@ -12,5 +12,10 @@
             "TInteres": 20000
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "combu": {
+            "valor": 500000,
+            "accion": "sumar"
+        }
+    }
 }
