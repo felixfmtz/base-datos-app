@@ -154,6 +154,10 @@
         "huevo ": {
             "valor": 33000,
             "accion": "sumar"
+        },
+        "vehículo ": {
+            "valor": 820000,
+            "accion": "sumar"
         }
     }
 }
