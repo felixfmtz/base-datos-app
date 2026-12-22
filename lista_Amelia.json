@@ -51,6 +51,14 @@
                     "NCuotas": "23",
                     "Frecuencia": "Martes",
                     "Transferencia": "Si"
+                },
+                {
+                    "nombreOriginal": "Rosalia Morinigo",
+                    "Deuda": "1.500.000",
+                    "Garante": "Sandra ",
+                    "NCuotas": "10",
+                    "Frecuencia": "Lunes",
+                    "Transferencia": "No"
                 }
             ]
         }
