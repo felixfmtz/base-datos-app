@@ -197,9 +197,15 @@
         "Fatima Fonseca. 140.000*10. Sa. C1": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 0,
+            "TCuota": 220000,
             "TInteres": 0,
             "Error": "en 6"
+        },
+        "Eliane Marisol Colman. 330.000*6. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 500000,
+            "TInteres": 0
         }
     },
     "Gastos": {
