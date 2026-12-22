@@ -43,6 +43,14 @@
                     "NCuotas": "",
                     "Frecuencia": "",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Hector Recalde 2",
+                    "Deuda": "1.725.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "23",
+                    "Frecuencia": "Martes",
+                    "Transferencia": "Si"
                 }
             ]
         }
