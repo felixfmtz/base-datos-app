@@ -64,6 +64,12 @@
             "NoTInteres": 0,
             "TCuota": 500000,
             "TInteres": 0
+        },
+        "Lourdes Arce. 80.000*30. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 705000,
+            "TInteres": 0
         }
     },
     "Gastos": {
