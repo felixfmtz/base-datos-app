@@ -158,6 +158,10 @@
         "vehículo ": {
             "valor": 820000,
             "accion": "sumar"
+        },
+        "queso leche ": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
