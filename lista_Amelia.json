@@ -279,6 +279,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "pasar semanal lunes"
+        },
+        "Salvio Alvarenga. Herramienta. 100.000*24. Mi": {
+            "NoTCuota": 250000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
