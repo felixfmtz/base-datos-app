@@ -52,6 +52,12 @@
         },
         "Eliane Mariela Colman. 476.000*10. Vi": {
             "sigpago": "25\/12\/2026"
+        },
+        "Nelson Ayala Meza. 330.000*6. Ma": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 330000,
+            "TInteres": 0
         }
     },
     "Gastos": {
