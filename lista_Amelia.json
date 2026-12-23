@@ -181,7 +181,7 @@
         "Pedro Francisco Martinez. 700.000*4": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 0,
+            "TCuota": 1200000,
             "TInteres": 0,
             "Error": "2 pago quincenal"
         }
