@@ -7,6 +7,12 @@
         },
         "Claudio Insfran. 3.850.000": {
             "sigpago": "26\/12\/2026"
+        },
+        "Anibal Godoy. 600.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 600000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
