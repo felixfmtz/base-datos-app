@@ -83,6 +83,14 @@
                     "NCuotas": "1",
                     "Frecuencia": "Quincenal",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Julia Gonzalez",
+                    "Deuda": "805.000",
+                    "Garante": "poco c71",
+                    "NCuotas": "17",
+                    "Frecuencia": "Lunes",
+                    "Transferencia": "Si"
                 }
             ]
         }
