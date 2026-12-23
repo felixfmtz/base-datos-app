@@ -239,5 +239,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "jesica": {
+            "valor": 664000,
+            "accion": "sumar"
+        }
+    }
 }
