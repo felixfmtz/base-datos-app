@@ -184,6 +184,12 @@
             "TCuota": 1200000,
             "TInteres": 0,
             "Error": "2 pago quincenal"
+        },
+        "Mario Medina. 330.000*6. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 380000,
+            "TInteres": 0
         }
     },
     "Gastos": {
