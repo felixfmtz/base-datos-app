@@ -175,6 +175,10 @@
         "combustible ": {
             "valor": 300000,
             "accion": "sumar"
+        },
+        "mais": {
+            "valor": 25000,
+            "accion": "sumar"
         }
     }
 }
