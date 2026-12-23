@@ -107,6 +107,12 @@
             "NoTInteres": 0,
             "TCuota": 165000,
             "TInteres": 0
+        },
+        "Luana Sosa. 280.000*10. Ma": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 410000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
