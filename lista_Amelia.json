@@ -486,6 +486,10 @@
         "casa ": {
             "valor": 28000,
             "accion": "sumar"
+        },
+        "pollo ": {
+            "valor": 150000,
+            "accion": "sumar"
         }
     }
 }
