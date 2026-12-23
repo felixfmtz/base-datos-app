@@ -216,6 +216,10 @@
         "mais": {
             "valor": 25000,
             "accion": "sumar"
+        },
+        "casa": {
+            "valor": 47000,
+            "accion": "sumar"
         }
     }
 }
