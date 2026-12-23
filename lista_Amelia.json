@@ -450,6 +450,12 @@
             "NoTInteres": 0,
             "TCuota": 440000,
             "TInteres": 0
+        },
+        "Santiago Garcia. Marcelo. 330.000*6. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1980000,
+            "TInteres": 0
         }
     },
     "Gastos": {
