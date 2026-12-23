@@ -19,6 +19,14 @@
                     "NCuotas": "2",
                     "Frecuencia": "Quincenal",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Marciano Cerdan",
+                    "Deuda": "1.000.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "10",
+                    "Frecuencia": "Miércoles",
+                    "Transferencia": "No"
                 }
             ]
         }
@@ -110,6 +118,12 @@
         },
         "Estanislaa Villar. 400.000*7. Mi": {
             "NoTCuota": 350000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
+        },
+        "Lindamir Pedroso. 420.000*10. Ma": {
+            "NoTCuota": 400000,
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 0
