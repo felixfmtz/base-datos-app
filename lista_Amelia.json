@@ -177,6 +177,13 @@
             "NoTInteres": 0,
             "TCuota": 650000,
             "TInteres": 0
+        },
+        "Pedro Francisco Martinez. 700.000*4": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "2 pago quincenal"
         }
     },
     "Gastos": {
