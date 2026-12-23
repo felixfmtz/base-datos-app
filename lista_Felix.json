@@ -78,6 +78,12 @@
         },
         "Marian Cristina Duarte. 280.000*5": {
             "sigpago": "30\/12\/2026"
+        },
+        "Antonia Baez. 220.000*6. Mi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
