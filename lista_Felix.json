@@ -243,6 +243,10 @@
         "jesica": {
             "valor": 664000,
             "accion": "sumar"
+        },
+        "jes": {
+            "valor": 2800000,
+            "accion": "sumar"
         }
     }
 }
