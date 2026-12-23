@@ -171,6 +171,12 @@
             "NoTInteres": 0,
             "TCuota": 60000,
             "TInteres": 0
+        },
+        "Maria Cristina Martinez. 325.000*2": {
+            "NoTCuota": 650000,
+            "NoTInteres": 0,
+            "TCuota": 650000,
+            "TInteres": 0
         }
     },
     "Gastos": {
