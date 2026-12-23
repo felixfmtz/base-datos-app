@@ -7,6 +7,12 @@
             "NoTInteres": 0,
             "TCuota": 110000,
             "TInteres": 0
+        },
+        "Pedro Flecha. Aire Portatil. 125.000*37. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 125000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
