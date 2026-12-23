@@ -87,6 +87,12 @@
         },
         "Lucia Quiñonez. 130.000*6. Sa": {
             "sigpago": "26\/12\/2026"
+        },
+        "Ignacio Insfran. 220.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
