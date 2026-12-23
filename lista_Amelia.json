@@ -135,5 +135,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "carne": {
+            "valor": 750000,
+            "accion": "sumar"
+        }
+    }
 }
