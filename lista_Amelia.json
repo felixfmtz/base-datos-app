@@ -266,6 +266,12 @@
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 0
+        },
+        "Angelina Elizabeth Lopez. 660.000*3": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 1980000,
+            "TInteres": 0
         }
     },
     "Gastos": {
