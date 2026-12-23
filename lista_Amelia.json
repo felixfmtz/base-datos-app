@@ -226,6 +226,10 @@
         "casa": {
             "valor": 47000,
             "accion": "sumar"
+        },
+        "casa ": {
+            "valor": 28000,
+            "accion": "sumar"
         }
     }
 }
