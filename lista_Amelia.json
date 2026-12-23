@@ -496,6 +496,10 @@
         "pollo ": {
             "valor": 150000,
             "accion": "sumar"
+        },
+        "cambu ": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
