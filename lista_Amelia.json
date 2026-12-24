@@ -156,6 +156,10 @@
         "gas. y mandioca ": {
             "valor": 145000,
             "accion": "sumar"
+        },
+        "combustible ": {
+            "valor": 330000,
+            "accion": "sumar"
         }
     }
 }
