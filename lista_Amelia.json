@@ -35,6 +35,14 @@
                     "NCuotas": "6",
                     "Frecuencia": "Miércoles",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Blanca Marlene Alarcon",
+                    "Deuda": "1.000.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "10",
+                    "Frecuencia": "Lunes",
+                    "Transferencia": "No"
                 }
             ]
         }
@@ -267,6 +275,12 @@
             "NoTCuota": 0,
             "NoTInteres": 0,
             "TCuota": 140000,
+            "TInteres": 0
+        },
+        "Blanca Marlene Alarcon. 140.000*10. Lu": {
+            "NoTCuota": 420000,
+            "NoTInteres": 0,
+            "TCuota": 0,
             "TInteres": 0
         }
     },
