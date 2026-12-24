@@ -9,5 +9,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "operador de tractor ": {
+            "valor": 750000,
+            "accion": "sumar"
+        }
+    }
 }
