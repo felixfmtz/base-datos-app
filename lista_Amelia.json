@@ -350,6 +350,10 @@
         "casa 2": {
             "valor": 9000,
             "accion": "sumar"
+        },
+        "cebolla ": {
+            "valor": 66000,
+            "accion": "sumar"
         }
     }
 }
