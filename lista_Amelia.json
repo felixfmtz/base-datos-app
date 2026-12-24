@@ -145,6 +145,10 @@
         "operador de tractor ": {
             "valor": 750000,
             "accion": "sumar"
+        },
+        "gas. y mandioca ": {
+            "valor": 145000,
+            "accion": "sumar"
         }
     }
 }
