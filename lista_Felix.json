@@ -1,7 +1,11 @@
 {
     "fecha_ultimo_guardado": "24\/12\/2026",
     "cuentas": [],
-    "Pagos": {},
+    "Pagos": {
+        "Jesica Figueredo. Marido. 150.000*4. Mi": {
+            "sigpago": "30\/12\/2026"
+        }
+    },
     "Gastos": {
         "obra": {
             "valor": 4590000,
