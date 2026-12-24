@@ -78,6 +78,10 @@
         "obra": {
             "valor": 4590000,
             "accion": "sumar"
+        },
+        "farma": {
+            "valor": 60000,
+            "accion": "sumar"
         }
     }
 }
