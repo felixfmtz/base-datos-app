@@ -102,5 +102,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "entregado ": {
+            "valor": 2230000,
+            "accion": "sumar"
+        }
+    }
 }
