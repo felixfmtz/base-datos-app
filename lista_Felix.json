@@ -149,6 +149,10 @@
         "control": {
             "valor": 48000,
             "accion": "sumar"
+        },
+        "pila": {
+            "valor": 5000,
+            "accion": "sumar"
         }
     }
 }
