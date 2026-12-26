@@ -153,6 +153,10 @@
         "pila": {
             "valor": 5000,
             "accion": "sumar"
+        },
+        "termo": {
+            "valor": 38000,
+            "accion": "sumar"
         }
     }
 }
