@@ -77,5 +77,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "locote ": {
+            "valor": 50000,
+            "accion": "sumar"
+        }
+    }
 }
