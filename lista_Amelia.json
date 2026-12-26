@@ -27,6 +27,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "victoria rodas cambiar"
+        },
+        "Alejandro Tomas Gimenez. 500.000*10. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 500000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
