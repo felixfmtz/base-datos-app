@@ -24,6 +24,9 @@
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 10000
+        },
+        "Liliana Olmedo. 70.000*10. Mi": {
+            "sigpago": "10\/01\/2027"
         }
     },
     "Gastos": {}
