@@ -27,6 +27,12 @@
         },
         "Liliana Olmedo. 70.000*10. Mi": {
             "sigpago": "10\/01\/2027"
+        },
+        "Lalia Barrios. 280.000*10. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 280000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
