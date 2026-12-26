@@ -106,6 +106,9 @@
             "NoTInteres": 0,
             "TCuota": 250000,
             "TInteres": 0
+        },
+        "Esteban Velazquez. 220.000*3": {
+            "sigpago": "28\/12\/2026"
         }
     },
     "Gastos": {}
