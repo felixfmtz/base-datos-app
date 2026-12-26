@@ -15,6 +15,9 @@
             "TCuota": 0,
             "TInteres": 0,
             "sigpago": "Pagado"
+        },
+        "Modesto Caceres. 560.000*5": {
+            "sigpago": "15\/01\/2027"
         }
     },
     "Gastos": {}
