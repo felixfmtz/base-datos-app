@@ -19,6 +19,14 @@
                     "NCuotas": "",
                     "Frecuencia": "Quincenal",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Matilde Rodriguez",
+                    "Deuda": "1.000.000",
+                    "Garante": "liza",
+                    "NCuotas": "6",
+                    "Frecuencia": "Lunes",
+                    "Transferencia": "No"
                 }
             ]
         }
@@ -410,6 +418,12 @@
             "NoTCuota": 440000,
             "NoTInteres": 0,
             "TCuota": 0,
+            "TInteres": 0
+        },
+        "Rosa Oviedo. Hijo. 600.000. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 540000,
             "TInteres": 0
         }
     },
