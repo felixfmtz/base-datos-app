@@ -425,6 +425,12 @@
             "NoTInteres": 0,
             "TCuota": 540000,
             "TInteres": 0
+        },
+        "Rosa Oviedo. Jessi. 720.000": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 720000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
