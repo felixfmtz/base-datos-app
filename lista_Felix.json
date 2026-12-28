@@ -27,6 +27,14 @@
                     "NCuotas": "6",
                     "Frecuencia": "Lunes",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Rosalba Ojeda",
+                    "Deuda": "250.000",
+                    "Garante": "balanza",
+                    "NCuotas": "8",
+                    "Frecuencia": "",
+                    "Transferencia": "No"
                 }
             ]
         }
