@@ -4,6 +4,12 @@
     "Pagos": {
         "Edgar Fleitas. 210.000*10. Lu": {
             "sigpago": "01\/01\/2027"
+        },
+        "Eliane Mariela Colman. 476.000*10. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 310000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
