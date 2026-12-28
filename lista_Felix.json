@@ -239,6 +239,10 @@
         "saul": {
             "valor": 30000,
             "accion": "sumar"
+        },
+        "Internet ": {
+            "valor": 130000,
+            "accion": "sumar"
         }
     }
 }
