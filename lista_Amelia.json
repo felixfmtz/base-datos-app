@@ -216,6 +216,12 @@
             "NoTInteres": 0,
             "TCuota": 1040000,
             "TInteres": 0
+        },
+        "Liz Mabel Sosa. 330.000*6. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 325000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
