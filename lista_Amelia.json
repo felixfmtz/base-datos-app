@@ -34,6 +34,12 @@
         },
         "Marcos Montania. 125.000*39. Lu": {
             "sigpago": "31\/12\/2026"
+        },
+        "Teresa de Fernandez. 60.000*44. C1": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 130000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
