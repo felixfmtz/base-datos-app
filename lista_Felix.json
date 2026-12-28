@@ -43,6 +43,14 @@
                     "NCuotas": "30",
                     "Frecuencia": "Diario",
                     "Transferencia": "Si"
+                },
+                {
+                    "nombreOriginal": "Rosalba Ojeda 2",
+                    "Deuda": "1.990.000",
+                    "Garante": "tv 43 Samsung ",
+                    "NCuotas": "",
+                    "Frecuencia": "Sábado",
+                    "Transferencia": "No"
                 }
             ]
         }
