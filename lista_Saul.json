@@ -48,5 +48,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "gomería ": {
+            "valor": 30000,
+            "accion": "sumar"
+        }
+    }
 }
