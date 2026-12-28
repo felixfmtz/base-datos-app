@@ -193,6 +193,12 @@
             "NoTInteres": 0,
             "TCuota": 405000,
             "TInteres": 0
+        },
+        "Gedalia DelValle. 180.000*30": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 2160000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
