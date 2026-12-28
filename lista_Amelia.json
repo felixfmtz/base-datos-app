@@ -278,10 +278,10 @@
             "TInteres": 0
         },
         "Delfina Britez. 2.200.000": {
-            "NoTCuota": 100000,
+            "NoTCuota": 0,
             "NoTInteres": 0,
             "TCuota": 0,
-            "TInteres": 200000,
+            "TInteres": 0,
             "Error": "corregir"
         },
         "Graciela Vargas. 30.000*44": {
