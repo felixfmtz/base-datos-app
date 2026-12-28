@@ -13,6 +13,12 @@
         },
         "Hugo Javier Gomez. 140.000*10. Sa": {
             "sigpago": "01\/01\/2027"
+        },
+        "Maria Romina Sosa. 280.000*10. Sa": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 280000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
