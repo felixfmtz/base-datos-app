@@ -40,6 +40,12 @@
             "NoTInteres": 0,
             "TCuota": 10000,
             "TInteres": 0
+        },
+        "Inocencia Gonzalez. 330.000*6. Lu": {
+            "NoTCuota": 100000,
+            "NoTInteres": 0,
+            "TCuota": 230000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
