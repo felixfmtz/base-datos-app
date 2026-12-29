@@ -22,6 +22,12 @@
         },
         "Cristina Yegros. 210.000*10. Sa": {
             "sigpago": "31\/12\/2026"
+        },
+        "Liz Karina Bogado. 220.000*6. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 220000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
