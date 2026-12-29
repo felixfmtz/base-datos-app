@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "29\/12\/2026",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Irene Martinez",
+                    "Deuda": "1.815.000",
+                    "Garante": "aire tokyo 12000",
+                    "NCuotas": "14",
+                    "Frecuencia": "Quincenal",
+                    "Transferencia": "No"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Eduardo David Fanego. 110.000*6. Sa. C1": {
             "sigpago": "31\/12\/2026",
