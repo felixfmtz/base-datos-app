@@ -181,6 +181,12 @@
             "NoTInteres": 0,
             "TCuota": 325000,
             "TInteres": 0
+        },
+        "Graciela Cardozo. 150.000*44": {
+            "NoTCuota": 1800000,
+            "NoTInteres": 0,
+            "TCuota": 450000,
+            "TInteres": 0
         }
     },
     "Gastos": {
