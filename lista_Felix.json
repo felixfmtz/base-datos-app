@@ -17,6 +17,13 @@
         },
         "Delcia Castillo. 1.200.000. C1": {
             "sigpago": "01\/01\/2027"
+        },
+        "Digna Lopez. 440.000*3": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "semanal"
         }
     },
     "Gastos": {}
