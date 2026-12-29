@@ -60,9 +60,9 @@
             "TInteres": 0
         },
         "Irene Martinez. 1.650.000": {
-            "NoTCuota": 0,
+            "NoTCuota": 400000,
             "NoTInteres": 0,
-            "TCuota": 0,
+            "TCuota": 500000,
             "TInteres": 0,
             "Error": "en 2 pagos"
         }
