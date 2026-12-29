@@ -101,7 +101,17 @@
             "TInteres": 0
         },
         "Juana de la Cruz. Delcy. 220.000*6. Lu": {
-            "sigpago": "04\/01\/2027"
+            "sigpago": "04\/01\/2027",
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 200000,
+            "TInteres": 0
+        },
+        "Raul Obregon. 210.000*10. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 630000,
+            "TInteres": 0
         }
     },
     "Gastos": {
