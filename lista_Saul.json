@@ -145,6 +145,12 @@
         },
         "Pascual Martinez Ramirez. 210.000*10. Sa": {
             "sigpago": "31\/12\/2026"
+        },
+        "Cesar Solis. 30.000*44": {
+            "NoTCuota": 90000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
