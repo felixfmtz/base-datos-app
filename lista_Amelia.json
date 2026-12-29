@@ -31,6 +31,13 @@
             "NoTInteres": 0,
             "TCuota": 125000,
             "TInteres": 0
+        },
+        "Maria Elizabeth Gonzalez. 140.000*10. Lu": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0,
+            "Error": "María elizabeth Martinez"
         }
     },
     "Gastos": {}
