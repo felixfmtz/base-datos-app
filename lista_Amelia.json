@@ -38,6 +38,12 @@
             "TCuota": 140000,
             "TInteres": 0,
             "Error": "María elizabeth Martinez"
+        },
+        "Maria del Rosario. 220.000*6. Vi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 660000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
