@@ -172,6 +172,12 @@
         },
         "Mabel Villalba. 660.000*6. Sa": {
             "sigpago": "31\/12\/2026"
+        },
+        "Maria Gricelda Fretes. 220.000*6. Ma": {
+            "NoTCuota": 220000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
