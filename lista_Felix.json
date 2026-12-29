@@ -11,6 +11,14 @@
                     "NCuotas": "14",
                     "Frecuencia": "Quincenal",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Milciades Baez",
+                    "Deuda": "3.315.000",
+                    "Garante": "aire goodweather 18000",
+                    "NCuotas": "40",
+                    "Frecuencia": "Miércoles",
+                    "Transferencia": "No"
                 }
             ]
         }
