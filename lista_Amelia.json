@@ -110,6 +110,10 @@
         "combustible ": {
             "valor": 320000,
             "accion": "sumar"
+        },
+        "agua ": {
+            "valor": 255000,
+            "accion": "sumar"
         }
     }
 }
