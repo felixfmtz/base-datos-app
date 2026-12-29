@@ -185,6 +185,10 @@
         "agua ": {
             "valor": 255000,
             "accion": "sumar"
+        },
+        "mandioca ": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
