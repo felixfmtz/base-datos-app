@@ -135,6 +135,10 @@
         "farma": {
             "valor": 61000,
             "accion": "sumar"
+        },
+        "mandioca": {
+            "valor": 20000,
+            "accion": "sumar"
         }
     }
 }
