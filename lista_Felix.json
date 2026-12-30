@@ -87,6 +87,10 @@
         "sual": {
             "valor": 120000,
             "accion": "sumar"
+        },
+        "piscina ": {
+            "valor": 75000,
+            "accion": "sumar"
         }
     }
 }
