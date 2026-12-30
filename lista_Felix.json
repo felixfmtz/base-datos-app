@@ -87,6 +87,12 @@
             "NoTInteres": 0,
             "TCuota": 980000,
             "TInteres": 0
+        },
+        "Pedro Franco. Aire Tokyo 12000 Btu. 100.000*28. Mi": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 100000,
+            "TInteres": 0
         }
     },
     "Gastos": {
