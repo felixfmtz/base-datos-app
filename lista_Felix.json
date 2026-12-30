@@ -34,5 +34,10 @@
             "TInteres": 0
         }
     },
-    "Gastos": {}
+    "Gastos": {
+        "sual": {
+            "valor": 120000,
+            "accion": "sumar"
+        }
+    }
 }
