@@ -123,7 +123,17 @@
             "TInteres": 0
         },
         "Estanislaa Villar. 400.000*7. Mi": {
-            "sigpago": "06\/01\/2027"
+            "sigpago": "06\/01\/2027",
+            "NoTCuota": 350000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
+        },
+        "Cynthia Carolina Baez. 15.000*44": {
+            "NoTCuota": 15000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
