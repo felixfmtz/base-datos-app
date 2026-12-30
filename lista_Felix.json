@@ -43,6 +43,14 @@
                     "NCuotas": "",
                     "Frecuencia": "",
                     "Transferencia": "Si"
+                },
+                {
+                    "nombreOriginal": "Pedro Silva",
+                    "Deuda": "1.000.000",
+                    "Garante": "hija",
+                    "NCuotas": "1",
+                    "Frecuencia": "Mensual",
+                    "Transferencia": "No"
                 }
             ]
         }
