@@ -395,6 +395,10 @@
         "mandioca": {
             "valor": 20000,
             "accion": "sumar"
+        },
+        "pan": {
+            "valor": 55000,
+            "accion": "sumar"
         }
     }
 }
