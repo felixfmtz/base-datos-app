@@ -27,6 +27,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "victoria rodas"
+        },
+        "Angela Roa. 78.000*5. Ma": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 78000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
