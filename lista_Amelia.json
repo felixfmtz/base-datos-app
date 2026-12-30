@@ -229,6 +229,12 @@
             "TCuota": 0,
             "TInteres": 0,
             "Error": "33"
+        },
+        "Edilberto Benitez. 80.000*33": {
+            "NoTCuota": 80000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
         }
     },
     "Gastos": {
