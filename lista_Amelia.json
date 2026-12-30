@@ -417,6 +417,10 @@
         "uña": {
             "valor": 150000,
             "accion": "sumar"
+        },
+        "banana": {
+            "valor": 7000,
+            "accion": "sumar"
         }
     }
 }
