@@ -91,6 +91,10 @@
         "piscina ": {
             "valor": 75000,
             "accion": "sumar"
+        },
+        "farma": {
+            "valor": 61000,
+            "accion": "sumar"
         }
     }
 }
