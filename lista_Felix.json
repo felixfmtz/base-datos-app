@@ -91,6 +91,14 @@
                     "NCuotas": "6",
                     "Frecuencia": "Miércoles",
                     "Transferencia": "No"
+                },
+                {
+                    "nombreOriginal": "Isabelina Villarreal",
+                    "Deuda": "1.252.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "25",
+                    "Frecuencia": "",
+                    "Transferencia": "Si"
                 }
             ]
         }
