@@ -107,6 +107,10 @@
         "bala": {
             "valor": 100000,
             "accion": "sumar"
+        },
+        "obra ": {
+            "valor": 60000,
+            "accion": "sumar"
         }
     }
 }
