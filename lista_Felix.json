@@ -153,6 +153,10 @@
         "combus": {
             "valor": 300000,
             "accion": "sumar"
+        },
+        "dario": {
+            "valor": 670000,
+            "accion": "sumar"
         }
     }
 }
