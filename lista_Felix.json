@@ -141,6 +141,10 @@
         "compra": {
             "valor": 120000,
             "accion": "sumar"
+        },
+        "combus": {
+            "valor": 300000,
+            "accion": "sumar"
         }
     }
 }
