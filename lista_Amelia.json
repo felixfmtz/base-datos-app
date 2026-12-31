@@ -147,6 +147,10 @@
         "obra ": {
             "valor": 60000,
             "accion": "sumar"
+        },
+        "casa ": {
+            "valor": 40000,
+            "accion": "sumar"
         }
     }
 }
