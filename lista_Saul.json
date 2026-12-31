@@ -21,7 +21,7 @@
             "TInteres": 0
         },
         "Cesar Solis. 30.000*44": {
-            "NoTCuota": 60000,
+            "NoTCuota": 300000,
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 0
@@ -34,6 +34,12 @@
         },
         "Librada Peralta. 220.000*6. Ju": {
             "NoTCuota": 220000,
+            "NoTInteres": 0,
+            "TCuota": 0,
+            "TInteres": 0
+        },
+        "Yenny Fabiola Segovia. 210.000*10. Lu": {
+            "NoTCuota": 210000,
             "NoTInteres": 0,
             "TCuota": 0,
             "TInteres": 0
