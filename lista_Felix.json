@@ -32,6 +32,12 @@
         },
         "Sonia Amarilla. 480.000*2": {
             "sigpago": "04\/01\/2027"
+        },
+        "Claudelina Lopez. Heladera prae. 100.000*25. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 100000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
