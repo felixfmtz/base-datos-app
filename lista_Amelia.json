@@ -279,6 +279,10 @@
         "helado ": {
             "valor": 11000,
             "accion": "sumar"
+        },
+        "bocaditos ": {
+            "valor": 150000,
+            "accion": "sumar"
         }
     }
 }
