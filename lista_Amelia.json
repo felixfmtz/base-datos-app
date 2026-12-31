@@ -201,6 +201,10 @@
         "casa ": {
             "valor": 40000,
             "accion": "sumar"
+        },
+        "combustible ": {
+            "valor": 100000,
+            "accion": "sumar"
         }
     }
 }
