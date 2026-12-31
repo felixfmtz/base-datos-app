@@ -275,6 +275,10 @@
         "combustible ": {
             "valor": 100000,
             "accion": "sumar"
+        },
+        "helado ": {
+            "valor": 11000,
+            "accion": "sumar"
         }
     }
 }
