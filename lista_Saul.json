@@ -1,47 +1,11 @@
 {
-    "fecha_ultimo_guardado": "31\/12\/2026",
+    "fecha_ultimo_guardado": "02\/01\/2027",
     "cuentas": [],
     "Pagos": {
-        "Carmen Cardozo Servin. 140.000*10. Ju": {
-            "NoTCuota": 140000,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Elva Mateus. 30.000*44": {
+        "Epifania Ortiz. 75.000*44": {
             "NoTCuota": 0,
             "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Maria Gauto. 30.000*44": {
-            "NoTCuota": 30000,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Cesar Solis. 30.000*44": {
-            "NoTCuota": 300000,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Rosalba Gonzalez Duarte. 40.000*24": {
-            "NoTCuota": 40000,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Librada Peralta. 220.000*6. Ju": {
-            "NoTCuota": 220000,
-            "NoTInteres": 0,
-            "TCuota": 0,
-            "TInteres": 0
-        },
-        "Yenny Fabiola Segovia. 210.000*10. Lu": {
-            "NoTCuota": 210000,
-            "NoTInteres": 0,
-            "TCuota": 0,
+            "TCuota": 75000,
             "TInteres": 0
         }
     },
