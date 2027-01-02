@@ -1,6 +1,20 @@
 {
     "fecha_ultimo_guardado": "02\/01\/2027",
-    "cuentas": [],
+    "cuentas": [
+        {
+            "seccion": "Crear cuenta",
+            "items": [
+                {
+                    "nombreOriginal": "Benigno Benitez",
+                    "Deuda": "500.000",
+                    "Garante": "Sin Garante",
+                    "NCuotas": "6",
+                    "Frecuencia": "Sábado",
+                    "Transferencia": "No"
+                }
+            ]
+        }
+    ],
     "Pagos": {
         "Bruno Martinez. 15.250.000": {
             "NoTCuota": 1000000,
