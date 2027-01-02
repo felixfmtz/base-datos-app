@@ -25,6 +25,12 @@
             "NoTInteres": 0,
             "TCuota": 400000,
             "TInteres": 0
+        },
+        "Mirian Graciela Martinez. 2.200.000. Ju": {
+            "NoTCuota": 0,
+            "NoTInteres": 0,
+            "TCuota": 2200000,
+            "TInteres": 0
         }
     },
     "Gastos": {}
